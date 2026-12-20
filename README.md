@@ -53,7 +53,36 @@ Vite настроен на относительные пути к ресурса
 - **@react-pdf/renderer** — создание PDF для конкретной заявки в браузере; Liberation Sans обеспечивает поддержку кириллицы.
 - **ESLint** — статическая проверка кода.
 
-Структура исходников описана в [`cabinet/src/STRUCTURE.md`](cabinet/src/STRUCTURE.md), схема таблиц — в [`cabinet/src/data/database/SCHEMA.md`](cabinet/src/data/database/SCHEMA.md).
+## Структура проекта
+
+```text
+.
+├── README.md                  # Запуск, публикация и обзор проекта
+├── flake.nix                  # Окружение разработки для Nix
+└── cabinet/                   # Приложение React
+    ├── package.json           # Зависимости и команды npm
+    ├── vite.config.ts         # Настройки сборки
+    └── src/
+        ├── main.tsx           # Точка входа
+        ├── App.tsx            # Маршруты приложения
+        ├── index.css          # Общие стили и настройки Tailwind CSS
+        ├── pages/             # Обзор заявок и страница отдельной заявки
+        ├── components/
+        │   ├── dashboard/     # Статистика, фильтры, таблица и карточки заявок
+        │   ├── order/         # Фильтры и представления позиций заявки
+        │   ├── invoice/       # Шаблон PDF-отчёта
+        │   ├── layout/        # Шапка приложения
+        │   └── shared/        # Общие панели и метки статусов
+        ├── data/
+        │   ├── orders.ts      # Подготовка данных для страниц
+        │   └── database/
+        │       ├── index.ts   # Чтение CSV
+        │       └── tables/    # Заявки, позиции, плательщики и счета
+        ├── types/             # Типы данных
+        └── assets/fonts/      # Шрифты для PDF
+```
+
+Подробнее: [структура исходников](cabinet/src/STRUCTURE.md) и [схема CSV-таблиц](cabinet/src/data/database/SCHEMA.md).
 
 ## Ограничения прототипа
 
