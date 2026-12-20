@@ -1,0 +1,5 @@
+number,orderNumber,filename,url,isTraining,note
+DEMO-853933,853933,invoice-demo.pdf,/materials/invoice-demo.pdf,true,Учебный счёт. Не для реальных платежей.
+DEMO-853934,853934,,,true,Учебный счёт. Не для реальных платежей.
+DEMO-853935,853935,,,true,Учебный счёт. Не для реальных платежей.
+DEMO-853936,853936,,,true,Учебный счёт. Не для реальных платежей.

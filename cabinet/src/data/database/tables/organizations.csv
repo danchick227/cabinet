@@ -1,0 +1,2 @@
+id,name,inn,kpp,address,email,isFictional,note
+payer-1,ООО Учебный покупатель,0000000000,000000000,"Учебный адрес, дом 0",buyer@example.com,true,Вымышленные учебные реквизиты. Не для реальных платежей.
