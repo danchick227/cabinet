@@ -17,7 +17,7 @@ export default function Dashboard() {
         <h1 className="text-3xl font-bold tracking-tight text-ink sm:text-4xl">Обзор заявок</h1>
         <p className="mt-2 text-sm leading-6 text-slate-500 sm:text-base">Следите за статусом заявок и оплатой в одном месте.</p>
       </div>
-      <section aria-label="Статистика заявок" className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+      <section aria-label="Статистика заявок" className="grid grid-cols-2 gap-4 max-sm:auto-rows-fr max-sm:gap-2 xl:grid-cols-4">
         {stats.map((stat) => <Card key={stat.label} {...stat} />)}
       </section>
       <OrdersSection orders={orders} />

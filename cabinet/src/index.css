@@ -21,9 +21,17 @@
 
 html {
   scrollbar-gutter: stable;
+
+  @variant max-sm {
+    scrollbar-gutter: auto;
+  }
 }
 
 body {
   margin: 0;
   min-width: 320px;
+
+  @variant max-sm {
+    min-width: 0;
+  }
 }
