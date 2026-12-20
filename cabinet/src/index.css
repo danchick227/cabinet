@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+
+/* 1. Объявляем цвета для Tailwind (появятся классы bg-brand, text-ink и т.д.) */
+@theme {
+  --color-brand: #2563eb;
+  --color-brand-hover: #1d4ed8;
+  --color-ink: #0f172a;
+  --color-surface: #ffffff;
+}
+
+/* 2. Используем их как базовые для всей страницы */
+:root {
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  color: var(--color-ink);
+  background: var(--color-surface);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
