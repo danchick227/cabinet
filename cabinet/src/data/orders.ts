@@ -6,8 +6,8 @@ const db = readDatabase()
 export const orders: Order[] = db.orders.map((row) => ({
   id: row.number,
   title: `Заявка ${row.number}`,
-  date: '',
-  status: 'Не указан',
+  date: row.date ?? '',
+  status: row.status === 'in_progress' ? 'В работе' : row.status === 'completed' ? 'Завершена' : 'Не указан',
   payment: row.paymentStatus === 'unpaid' ? 'Ожидает оплаты' : row.paymentStatus === 'paid' ? 'Оплачена' : 'Не указан',
   price: Number(row.totalKopecks) / 100,
 }))

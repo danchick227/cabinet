@@ -7,6 +7,7 @@ import { PDFDownloadLink } from '@react-pdf/renderer'
 import InvoiceDocument from '../components/invoice/InvoiceDocument'
 
 const money = new Intl.NumberFormat('ru-RU', { style: 'currency', currency: 'RUB', maximumFractionDigits: 0 })
+const date = new Intl.DateTimeFormat('ru-RU', { day: 'numeric', month: 'short', year: 'numeric' })
 
 export default function OrderPage() {
   const { orderId } = useParams()
@@ -29,6 +30,7 @@ export default function OrderPage() {
                 <div className="grid gap-6 max-sm:gap-2 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
                   <div>
                     <h1 className="text-3xl font-bold tracking-tight text-ink max-sm:text-xl">Заявка {order.id}</h1>
+                    {order.date && <p className="mt-2 text-sm text-slate-500">Дата заявки: <time dateTime={order.date}>{date.format(new Date(`${order.date}T00:00:00`))}</time></p>}
                     <div className="mt-3 max-sm:mt-1">
                       <StatusBadge label={order.status} className={order.status === 'Завершена' ? 'bg-emerald-50 text-emerald-700 ring-emerald-600/10' : 'bg-amber-50 text-amber-700 ring-amber-600/10'} />
                     </div>

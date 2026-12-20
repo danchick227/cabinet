@@ -5,7 +5,7 @@ import positionsCsv from './tables/positions.csv?raw'
 import invoicesCsv from './tables/invoices.csv?raw'
 
 export type OrganizationRow = { id: string; name: string; inn: string; kpp: string; address: string; email: string; isFictional: string; note: string }
-export type OrderRow = { number: string; paymentStatus: string; currency: string; totalKopecks: string; payerId: string; processingNote: string }
+export type OrderRow = { number: string; paymentStatus: string; currency: string; totalKopecks: string; payerId: string; processingNote: string; date?: string; status?: string }
 export type PositionRow = { orderNumber: string; id: string; clientName: string; supplierName: string; supplierSku: string; quantity: string; unit: string; unitPriceKopecks: string; shippingEta: string; status: string }
 export type InvoiceRow = { number: string; orderNumber: string; filename: string; url: string; isTraining: string; note: string }
 

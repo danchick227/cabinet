@@ -1,5 +1,5 @@
-number,paymentStatus,currency,totalKopecks,payerId,processingNote
-853933,unpaid,RUB,13178600,payer-1,"Девять позиций подобраны, одна ожидает подбора. Статусы и их представление покупателю продумайте самостоятельно."
-853934,paid,RUB,1266000,payer-1,Все позиции подобраны.
-853935,unpaid,RUB,3510000,payer-1,Одна позиция ожидает подбора.
-853936,unpaid,RUB,902000,payer-1,Все позиции подобраны.
+number,paymentStatus,currency,totalKopecks,payerId,processingNote,date,status
+853933,unpaid,RUB,13178600,payer-1,"Девять позиций подобраны, одна ожидает подбора.",2026-12-14,in_progress
+853934,paid,RUB,1266000,payer-1,Все позиции подобраны.,2026-12-15,completed
+853935,unpaid,RUB,3510000,payer-1,Одна позиция ожидает подбора.,2026-12-16,in_progress
+853936,unpaid,RUB,902000,payer-1,Все позиции подобраны.,2026-12-17,in_progress
